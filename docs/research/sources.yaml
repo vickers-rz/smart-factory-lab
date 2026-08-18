@@ -1,0 +1,72 @@
+last_reviewed: 2026-08-19
+
+sources:
+  - id: siemens-xcelerator-2022
+    vendor: Siemens
+    type: primary
+    title: Siemens launches Siemens Xcelerator
+    url: https://press.siemens.com/global/en/pressrelease/siemens-launches-siemens-xcelerator-open-digital-business-platform-accelerate-digital
+
+  - id: siemens-industrial-operations-x
+    vendor: Siemens
+    type: primary
+    title: Industrial Operations X developer overview
+    url: https://developer.siemens.com/industrial-operations-x/overview.html
+
+  - id: siemens-insights-hub
+    vendor: Siemens
+    type: primary
+    title: Insights Hub and Industrial IoT overview
+    url: https://developer.siemens.com/insights-hub/overview.html
+
+  - id: siemens-executable-twin
+    vendor: Siemens
+    type: primary
+    title: Executable Digital Twin
+    url: https://www.siemens.com/en-us/products/simcenter/integration-solutions/executable-digital-twin/
+
+  - id: siemens-industrial-copilot-2023
+    vendor: Siemens
+    type: primary
+    title: Siemens and Microsoft introduce Industrial Copilot
+    url: https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-partner-drive-cross-industry-ai-adoption
+
+  - id: siemens-industrial-ai-2026
+    vendor: Siemens
+    type: primary
+    title: Siemens technologies for the industrial AI revolution at CES 2026
+    url: https://press.siemens.com/global/en/pressrelease/siemens-unveils-technologies-accelerate-industrial-ai-revolution-ces-2026
+
+  - id: nvidia-cosmos-documentation
+    vendor: NVIDIA
+    type: primary
+    title: NVIDIA Cosmos documentation
+    url: https://docs.nvidia.com/cosmos/index.html
+
+  - id: nvidia-cosmos-3
+    vendor: NVIDIA
+    type: primary
+    title: Cosmos 3 documentation
+    url: https://docs.nvidia.com/cosmos/latest/cosmos3/index.html
+
+  - id: nvidia-cosmos-predict-technical
+    vendor: NVIDIA
+    type: primary
+    title: Cosmos-Predict1 research overview
+    url: https://research.nvidia.com/labs/dir/cosmos1/
+
+  - id: nvidia-cosmos-data-tools-2025
+    vendor: NVIDIA
+    type: primary
+    title: Cosmos world foundation models and physical AI data tools
+    url: https://nvidianews.nvidia.com/news/nvidia-announces-major-release-of-cosmos-world-foundation-models-and-physical-ai-data-tools
+
+  - id: tesla-ai-robotics
+    vendor: Tesla
+    type: primary
+    title: Tesla AI and Robotics
+    url: https://www.tesla.com/AI
+
+notes:
+  - Tesla's public AI page supports claims about fleet-sourced scenarios, world representation, planning, open- and closed-loop evaluation, hardware-in-the-loop testing, simulation, and OTA-capable software foundations.
+  - The repository does not infer an unpublished Tesla model architecture or label FSD as a specific world-model implementation without stronger primary evidence.
